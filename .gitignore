@@ -1,0 +1,82 @@
+# =========================================================
+#  Maven
+# =========================================================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+# El wrapper se sube (mvnw, mvnw.cmd, .mvn/wrapper/maven-wrapper.properties),
+# pero no el jar descargado
+.mvn/wrapper/maven-wrapper.jar
+
+# =========================================================
+#  Quarkus
+# =========================================================
+/.quarkus/cli/plugins/
+.certs/
+
+# =========================================================
+#  Variables de entorno y secretos (credenciales de BD, etc.)
+# =========================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# =========================================================
+#  Claude Code: se sube .claude/skills, no la config local
+# =========================================================
+.claude/settings.local.json
+
+# =========================================================
+#  IDEs
+# =========================================================
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.factorypath
+bin/
+
+# NetBeans
+nbproject/
+nb-configuration.xml
+
+# Visual Studio Code
+.vscode/
+
+# =========================================================
+#  Sistema operativo
+# =========================================================
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+
+# =========================================================
+#  Logs y temporales
+# =========================================================
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+*.orig
+*.rej
